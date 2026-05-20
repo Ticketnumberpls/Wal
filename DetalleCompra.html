@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <title>Walmart | Detalle de Producto</title>
+        <link rel="stylesheet" href="styleDetalle.css">
+        <link rel="stylesheet" href="styleHeader.css">
+        <link rel="stylesheet" href="styleFooter.css">
+    </head>
+    <body>
+        <div class="ParentHeader" id="WalmartHeader" role="banner">
+            <div class="Header">
+                <button class="MenuMobileBtn" aria-label="Abrir menú">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <button class="Spark-Home" id="btnHome">
+                    <a class="active" href="#">
+                        <img src="Assets/WMT-Spark-SparkYellow-RGB.png" alt="Walmart Logo" class="Logo">
+                    </a> 
+                </button>
+                
+                <button class="FavoritesBtn" aria-label="Ver mis productos guardados para reordenar">
+                    <span class="LineaSuperior">Vuelve a pedirlos</span>
+                    <span class="LineaInferior">Tus Productos</span>
+                </button> 
+
+                <button class="CuentaBtn" id="btnCuenta" aria-label="Iniciar sesión o gestionar mi cuenta">
+                    <i class="fa-regular fa-user IconoMobile"></i>
+                    <span class="LineaSuperior TextoDesktop">Iniciar Sesión</span>
+                    <span class="LineaInferior TextoDesktop">Tu Cuenta</span>
+                </button> 
+
+                <button class="CarritoBtn" id="btnCarrito" aria-label="Carrito de compras, 0 artículos, total 0 pesos">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="CarritoPrecio">$0.00</span>
+                </button> 
+
+                <div class="SearchBar">
+                    <div class="SearchWrapper">
+                        <input type="text" placeholder="Buscar en Walmart en línea o en tienda">
+                        <button class="SearchIconBtn" aria-label="Buscar">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="SubHeader" role="navigation">
+                <button class="DepartamentosBtn" aria-label="Ver departamentos">
+                    Departamentos
+                </button>
+                <button class="OfertasBtn" aria-label="Ver ofertas">
+                    Ofertas
+                </button>
+                <nav class="nav-links-sub" aria-label="Navegación secundaria">
+                    <span class="separator" aria-hidden="true">|</span>
+                    <a href="#" class="sub-link" aria-label="Promociones">Promociones</a>
+                    <a href="#" class="sub-link" aria-label="Súper">Súper</a>
+                    <a href="#" class="sub-link" aria-label="Nuestras marcas">Nuestras marcas</a>
+                    <a href="#" class="sub-link" aria-label="Walmart Pass">Walmart Pass</a>
+                </nav>
+                <button id="theme-toggle" class="theme-btn" aria-label="Cambiar modo de pantalla">🌗 Modo</button>
+            </div>
+        </div>
+
+        <main class="product-container">
+            <nav class="breadcrumbs" aria-label="Historial de navegación">
+                <span class="desktop-only">Home &gt; Categorias &gt; Snacks </span>
+            </nav>
+
+            <section class="gallery-wrapper" aria-label="Galería de imágenes del producto">
+                <div class="thumbnails desktop-only" role="group" aria-label="Seleccionar miniatura de imagen">
+                    <button class="thumb-box active" aria-label="Ver imagen 1 de Nutella B-ready" aria-pressed="true">
+                        <img src="Assets/NUTELLABREADY.png" alt="Vista frontal Nutella B-ready">
+                    </button>
+                    <button class="thumb-box" aria-label="Ver imagen 2 de Nutella B-ready" aria-pressed="false">
+                        <img src="Assets/NUTELLABREADY.png" alt="Vista del empaque Nutella B-ready">
+                    </button>
+                    <button class="thumb-box" aria-label="Ver imagen 3 de Nutella B-ready" aria-pressed="false">
+                        <img src="Assets/NUTELLABREADY.png" alt="Información nutrimental Nutella B-ready">
+                    </button>
+                </div>
+                <div class="main-image">
+                    <img src="Assets/NUTELLABREADY.png" alt="Galleta crujiente Nutella B-ready rellena de crema de avellanas con cacao 22 g" class="product-img-render">
+                </div>
+            </section>
+
+            <section class="purchase-panel" aria-label="Opciones de compra">
+                <div class="brand-heart">
+                    <span class="brand">Nutella</span>
+                    <button class="heart-icon-btn" aria-label="Agregar a mi lista de deseos" aria-pressed="false">♡</button>
+                </div>
+            
+                <h1 class="product-title">Galleta crujiente Nutella B-ready rellena de crema de avellanas con cacao 22 g</h1>
+            
+                <div class="price-tag" aria-label="Precio: 99 pesos con 99 centavos">$ 99.99 
+                    <button class="info-icon" aria-label="Más detalles sobre el precio original">?</button>
+                </div>
+
+                <div class="action-buttons">
+                    <button class="btn btn-secondary">Comprar Ahora</button>
+                    <button class="btn btn-primary">Agregar al Carrito</button>
+                </div>
+
+                <div class="delivery-info">
+                    <div class="promo-msi desktop-only">
+                        <p>💳 Hasta <strong>3 meses sin intereses de $6.00</strong> <a href="#" aria-label="Ver detalles de meses sin intereses">Ver detalles</a></p>
+                        <p><button class="info-icon" aria-label="Ayuda sobre MSI">?</button> <a href="#">Más información sobre MSI</a></p>
+                        <hr>
+                    </div>
+                
+                    <p>🚗 Pickup sin costo, <strong>mañana</strong> en <span class="underline desktop-only">SC Lopez Mateo Fundidores</span></p>
+                    <p>🛍️ Envío desde tienda, llega <strong>mañana</strong> a <span class="underline desktop-only">Franceses</span></p>
+                    <p>☀️ Vendido y enviado por <strong>WALMART</strong></p>
+                </div>
+            </section>
+
+            <section class="sticky-promo desktop-only" aria-label="Promoción rápida">
+                <div class="sticky-content">
+                    <div class="sticky-thumb">
+                        <img src="Assets/WMT-Spark-SparkYellow-RGB.png" alt="Miniatura Nutella B-ready">
+                    </div>
+                    <div class="sticky-details">
+                        <p class="sticky-name">Nutella B-ready 22 g</p>
+                        <p class="sticky-price" aria-label="Precio actual 99.99 pesos">$ 99.99 <span class="old-price" aria-label="Precio anterior">$104.99</span> <span class="discount-badge">Ahorras $5.00</span></p>
+                    </div>
+                    <button class="btn btn-primary btn-sm" aria-label="Agregar un artículo de Nutella B-ready al carrito">+ Agregar</button>
+                </div>
+            </section>
+
+            <section class="product-info-section" aria-label="Especificaciones del producto">
+                <h2 class="main-info-title">Información del artículo</h2>
+            
+                <details open class="info-accordion" id="accordion-details">
+                    <summary class="info-accordion-header" aria-controls="accordion-content" aria-expanded="true">
+                        <span>Detalles del artículo</span>
+                        <span class="accordion-arrow-icon"><i class="fa-solid fa-chevron-up" aria-hidden="true"></i></span>
+                    </summary>
+                
+                    <div class="info-accordion-content" id="accordion-content" role="region" aria-labelledby="accordion-details">
+                        <ul class="root-bullet-list">
+                            <li>
+                                <span class="bullet-text">Galleta de oblea crujiente rellena de la auténtica y cremosa crema de avellanas con cacao Nutella® (81.5%) y chispas de oblea inflada (2.5%).</span>
+                            </li>
+                            <li>
+                                <span class="bullet-text font-bold">Especificaciones:</span>
+                                <ul class="nested-square-list">
+                                    <li><strong>Contenido Neto:</strong> 22 g.</li>
+                                    <li><strong>Marca:</strong> Nutella.</li>
+                                    <li><strong>Tipo de empaque:</strong> Envoltura individual para conservar su frescura.</li>
+                                    <li><strong>Alérgenos:</strong> Contiene avellanas, leche, soya y gluten.</li>
+                                </ul>
+                            </li>
+                            <li>
+                                <span class="bullet-text font-bold">Características principales:</span>
+                                <ul class="nested-square-list">
+                                    <li>La forma más práctica y limpia de disfrutar Nutella® en cualquier momento y lugar.</li>
+                                    <li>Textura perfecta que combina la ligereza de la oblea con la cremosidad del relleno.</li>
+                                    <li>Ideal para llevar como snack a la escuela, la oficina o durante tus viajes.</li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </div>
+                </details>
+            </section>
+
+            <section class="reviews-section" aria-label="Calificaciones de los clientes">
+                <h2>Calificaciones y Opiniones</h2>
+                <div class="reviews-summary-layout">
+                    <div class="rating-numeric">
+                        <span class="big-score">4.2</span> <span class="score-context">de 5</span>
+                        <div class="stars-row" aria-label="4.2 de 5 estrellas de calificación">⭐⭐⭐⭐☆ <span class="reviews-count">(123 Reviews)</span></div>
+                    </div>
+                    <div class="reviews-visual-box" aria-hidden="true">
+                        <div class="rating-bar-mock"><span>5 estrellas</span><div class="bar-fill" style="width: 70%; min-width:120px;"></div></div>
+                        <div class="rating-bar-mock"><span>4 estrellas</span><div class="bar-fill" style="width: 20%; min-width:40px;"></div></div>
+                        <div class="rating-bar-mock"><span>3 estrellas</span><div class="bar-fill" style="width: 5%; min-width:10px;"></div></div>
+                    </div>
+                </div>
+
+                <div class="comments-container">
+                    <h3>Comentarios de clientes</h3>
+                    <article class="comment-card">
+                        <div class="comment-meta"><strong>Juan M.</strong> | <span aria-label="5 estrellas">⭐⭐⭐⭐⭐</span> | 15 de Mayo, 2026</div>
+                        <p class="comment-text">Excelente producto, llegó súper rápido y crujiente como siempre.</p>
+                    </article>
+                    <article class="comment-card">
+                        <div class="comment-meta"><strong>Ana P.</strong> | <span aria-label="4 estrellas">⭐⭐⭐⭐☆</span> | 12 de Mayo, 2026</div>
+                        <p class="comment-text">Muy ricas, el empaque llegó un poco presionado pero el producto intacto.</p>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer class="main-footer" role="contentinfo">
+            <div class="footer-columns">
+                <nav class="footer-col" aria-label="Soporte">
+                    <a href="#">Centro de Ayuda</a>
+                    <a href="#">Aviso de Privacidad Integral</a>
+                    <a href="#">Términos y Condiciones</a>
+                    <a href="#">Publicidad Personalizada</a>
+                </nav>
+                <nav class="footer-col" aria-label="Legales">
+                    <a href="#">Propiedad Intelectual</a>
+                    <a href="#">Legales</a>
+                    <a href="#">Facturación Electrónica</a>
+                    <a href="#">Publicidad personalizada</a>
+                </nav>
+                <nav class="footer-col" aria-label="Servicios">
+                    <a href="#">Devoluciones</a>
+                    <a href="#">Beneficios</a>
+                    <a href="#">Suscríbete a nuestro Newsletter</a>
+                    <a href="#">Solicitud de eliminación de cuenta</a>
+                </nav>
+                <nav class="footer-col" aria-label="Negocios">
+                    <a href="#">Proveedores</a>
+                    <a href="#">Walmart US</a>
+                    <a href="#">Vende con Nosotros</a>
+                    <a href="#">Buscador de Tiendas</a>
+                </nav>
+            </div>
+        </footer>
+        <script src="scriptHeader.js"></script>
+        <script src="scriptModoObscuro.js"></script>
+        <script>
+            // Script de Accesibilidad dinámico para actualizar los estados de los colapsables
+            const accordion = document.getElementById('accordion-details');
+            const summary = accordion.querySelector('summary');
+            accordion.addEventListener('toggle', () => {
+                summary.setAttribute('aria-expanded', accordion.open);
+                const icon = summary.querySelector('.accordion-arrow-icon i');
+                if(accordion.open) {
+                    icon.className = "fa-solid fa-chevron-up";
+                } else {
+                    icon.className = "fa-solid fa-chevron-down";
+                }
+            });
+        </script>
+    </body>
+</html>

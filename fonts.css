@@ -1,0 +1,70 @@
+/* --- Font Definitions --- */
+@font-face {
+font-family: 'Everyday Sans Web';
+src: url('Assets/EverydaySans-WebFonts/EverydaySans-Regular-Web.woff2') format('woff2'),
+url('Assets/EverydaySans-WebFonts/EverydaySans-Light-Web.woff') format('woff');
+font-weight: 300;
+font-style: normal;
+}
+
+.EverydaySans-Light-Web {
+font-family: 'Everyday Sans Web';
+font-weight: 300;
+font-style: normal;
+}
+
+@font-face {
+font-family: 'Everyday Sans Web';
+src: url('Assets/EverydaySans-WebFonts/EverydaySans-Regular-Web.woff2') format('woff2'),
+url('Assets/EverydaySans-WebFonts/EverydaySans-Regular-Web.woff') format('woff');
+font-weight: 400;
+font-style: normal;
+}
+
+.EverydaySans-Regular-Web {
+font-family: 'Everyday Sans Web';
+font-weight: 400;
+font-style: normal;
+}
+
+@font-face {
+font-family: 'Everyday Sans Web';
+src: url('Assets/EverydaySans-WebFonts/EverydaySans-Medium-Web.woff2') format('woff2'),
+url('Assets/EverydaySans-WebFonts/EverydaySans-Medium-Web.woff') format('woff');
+font-weight: 500;
+font-style: normal;
+}
+
+.EverydaySans-Medium-Web {
+font-family: 'Everyday Sans Web';
+font-weight: 500;
+font-style: normal;
+}
+
+@font-face {
+font-family: 'Everyday Sans Web';
+src: url('Assets/EverydaySans-WebFonts/EverydaySans-Bold-Web.woff2') format('woff2'),
+url('Assets/EverydaySans-WebFonts/EverydaySans-Bold-Web.woff') format('woff');
+font-weight: 700;
+font-style: normal;
+}
+
+.EverydaySans-Bold-Web {
+font-family: 'Everyday Sans Web';
+font-weight: 700;
+font-style: normal;
+}
+
+@font-face {
+font-family: 'Everyday Sans Web';
+src: url('Assets/EverydaySans-WebFonts/EverydaySans-Black-Web.woff2') format('woff2'),
+url('Assets/EverydaySans-WebFonts/EverydaySans-Black-Web.woff') format('woff');
+font-weight: 900;
+font-style: normal;
+}
+
+.EverydaySans-Black-Web {
+font-family: 'Everyday Sans Web';
+font-weight: 900;
+font-style: normal;
+}

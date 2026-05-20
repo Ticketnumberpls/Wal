@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styleCarrito.css">
+    <link rel="stylesheet" href="styleHeader.css">
+    <title>Walmart | Carrito de Compra</title>
+</head>
+<body data-theme="light">
+    <div id="onboarding-overlay" class="onboarding-overlay">
+        <div class="onboarding-card">
+            <div class="onboarding-slide active" data-step="1">
+                <div class="onboarding-icon">🛒</div>
+                <h2>¡Bienvenido a tu Carrito!</h2>
+                <p>Aquí puedes gestionar tus productos, elegir entre envío a domicilio o Pickup, y revisar tu total estimado antes de pagar.</p>
+            </div>
+
+            <div class="onboarding-slide" data-step="2">
+                <div class="onboarding-icon">🌗</div>
+                <h2>¿No tenemos tu producto en tiendas?</h2>
+                <p>Pidelo en linea para un envio a domicilio.</p>
+            </div>
+
+            <div class="onboarding-slide" data-step="3">
+                <div class="onboarding-icon">💳</div>
+                <h2>Pago Rápido y Seguro</h2>
+                <p>Completa tu dirección, selecciona el método de entrega y paga a meses sin intereses de forma totalmente segura.</p>
+            </div>
+
+            <div class="onboarding-footer">
+                <button id="onboarding-skip" class="btn-skip">Omitir</button>
+                <div class="onboarding-dots">
+                    <span class="dot active"></span>
+                    <span class="dot"></span>
+                    <span class="dot"></span>
+                </div>
+                <button id="onboarding-next" class="btn-next">Siguiente</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="ParentHeader" id="WalmartHeader" role="banner">
+        <div class="Header">
+            <button class="MenuMobileBtn" aria-label="Abrir menú">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <a class="Spark-Home" id="btnHome" href="#" aria-label="Ir al inicio de Walmart">
+                <img src="Assets/WMT-Spark-SparkYellow-RGB.png" alt="Walmart Logo" class="Logo">
+            </a> 
+            
+            <button class="FavoritesBtn" aria-label="Ver mis productos guardados para reordenar">
+                <span class="LineaSuperior">Vuelve a pedirlos</span>
+                <span class="LineaInferior">Tus Productos</span>
+            </button> 
+
+            <button class="CuentaBtn" id="btnCuenta" aria-label="Iniciar sesión o gestionar mi cuenta">
+                <i class="fa-regular fa-user IconoMobile"></i>
+                <span class="LineaSuperior TextoDesktop">Iniciar Sesión</span>
+                <span class="LineaInferior TextoDesktop">Tu Cuenta</span>
+            </button> 
+
+            <button class="CarritoBtn" id="btnCarrito" aria-label="Carrito de compras, 1 artículo, total 99.99 pesos">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="CarritoPrecio">$99.99</span>
+            </button> 
+
+            <div class="SearchBar">
+                <div class="SearchWrapper">
+                    <input type="text" placeholder="Buscar en Walmart en línea o en tienda">
+                    <button class="SearchIconBtn" aria-label="Buscar">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div class="SubHeader" role="navigation">
+            <button class="DepartamentosBtn" aria-label="Ver departamentos">
+                Departamentos
+            </button>
+            <button class="OfertasBtn" aria-label="Ver ofertas">
+                Ofertas
+            </button>
+            <nav class="nav-links-sub" aria-label="Navegación secundaria">
+                <span class="separator" aria-hidden="true">|</span>
+                <a href="#" class="sub-link">Promociones</a>
+                <a href="#" class="sub-link">Súper</a>
+                <a href="#" class="sub-link">Nuestras marcas</a>
+                <a href="#" class="sub-link">Walmart Pass</a>
+            </nav>
+            <button id="theme-toggle" class="theme-btn" aria-label="Cambiar modo de pantalla">🌗 Modo</button>
+        </div>
+    </div>
+
+    <nav class="Breadcrumbs" id="id_Breadcrumbs" aria-label="Usted está aquí">
+        <a href="PantallaPrincipal.html">Home</a> 
+        <i class="fa-solid fa-chevron-right" aria-hidden="true"></i> 
+        <span>Carrito</span>
+    </nav>
+
+    <main class="MainContainer">  
+        <section class="ContentColumn">
+            <h1 class="MainTitle">Carrito</h1>
+
+            <div class="DeliveryOptions">
+                <label class="OptionCard Active" for="deliveryPickup">
+                    <input type="radio" id="deliveryPickup" name="deliveryMethod" checked>
+                    <div class="OptionContent">
+                        <i class="fa-solid fa-car IconoOption" aria-hidden="true"></i>
+                        <div class="OptionText">
+                            <strong>Pickup</strong>
+                            <span>Disponible</span>
+                        </div>
+                    </div>
+                </label>
+
+                <label class="OptionCard" for="deliveryEnvio">
+                    <input type="radio" id="deliveryEnvio" name="deliveryMethod">
+                    <div class="OptionContent">
+                        <i class="fa-solid fa-house IconoOption" aria-hidden="true"></i>
+                        <div class="OptionText">
+                            <strong>Envío</strong>
+                            <span>Disponible</span>
+                        </div>
+                    </div>
+                </label>
+            </div>
+
+            <div class="CartCard">
+                <h2 class="CardHeader"><i class="fa-solid fa-car" aria-hidden="true"></i> Pickup o Envío</h2>
+                <h3 class="SectionInsideTitle">Cantidad de Productos</h3>
+
+                <div class="ProductRow">
+                    <div class="ProductImageContainer">
+                        <div class="ImagePlaceholder">
+                            <i class="fa-regular fa-image" aria-hidden="true"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="ProductDetails">
+                        <h4 class="ProductName">Galleta crujiente Nutella B-ready rellena de crema de avellanas con cacao 22 g</h4>
+                        <span class="ProductPriceUnit">$18.00/pza</span>
+                        
+                        <div class="PromoInfo">
+                            <i class="fa-solid fa-credit-card" aria-hidden="true"></i> Hasta <strong>3 meses sin intereses de $6.00</strong> <a href="#" class="LinkInfo">Ver tarjetas participantes</a>
+                        </div>
+
+                        <div class="ProductActionsContainer">
+                            <div class="ProductActionsInner">
+                                <button class="BtnEliminar">Eliminar</button>
+                                <div class="QuantitySelector">
+                                    <button class="QtyBtn" aria-label="Disminuir cantidad">-</button>
+                                    <span class="QtyValue">1</span>
+                                    <button class="QtyBtn" aria-label="Aumentar cantidad">+</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ProductPriceTotal">
+                        $ 99.99
+                    </div>
+                </div>
+            </div>
+
+            <div class="CheckoutCard">
+                <div class="CheckoutTabs" role="tablist">
+                    <span class="TabItem Active" role="tab" aria-selected="true">Dirección</span>
+                    <span class="TabItem" role="tab" aria-selected="false">Envío</span>
+                    <span class="TabItem" role="tab" aria-selected="false">Pago</span>
+                </div>
+            </div>
+        </section>
+
+        <aside class="SummaryColumn">
+            <div class="SummaryCard">
+                <button class="BtnPrimary MainActionButton">Continuar</button>
+                
+                <div class="SummaryContent">
+                    <div class="SummaryRow SubtotalRow">
+                        <div class="LabelGroup">
+                            <span class="Label">Subtotal</span>
+                            <p class="SummarySubtext">Elige envío a domicilio o Pickup</p>
+                        </div>
+                        <div class="ValueGroup">
+                            <span class="Value">$ 99.99</span>
+                            <button class="LinkElegir">Elegir</button>
+                        </div>
+                    </div>
+
+                    <hr class="Divider">
+
+                    <div class="SummaryRow">
+                        <span class="Label">Envío</span>
+                        <span class="Value">$ 99.99</span>
+                    </div>
+
+                    <div class="SummaryRow TotalRow">
+                        <span class="Label">Total Estimado</span>
+                        <span class="Value">$ 99.99</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </main>
+    <script src="scriptHeader.js"></script>
+    <script src="scriptModoObscuro.js"></script>
+    <script src="scriptOnboarding.js"></script>
+</body>
+</html>

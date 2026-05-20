@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styleInicioSesion.css">
+    <title>Walmart | Registra tu cuenta</title>
+</head>
+<body>
+
+    <main class="AuthWrapper">
+
+        <div class="AuthLogoContainer">
+            <img src="Assets/WMT-Spark-SparkYellow-RGB.png" alt="Walmart Spark Logo" class="AuthLogo_V2">
+        </div>
+
+        <section class="AuthStepContainer">
+            <h1 class="AuthTitle">Llena tus datos</h1>
+            
+            <div class="UserEmailDisplay">
+                <span class="Label">Correo electrónico</span>
+                <div class="EmailRow">
+                    <span class="EmailText">Correo electronico o celular.</span>
+                    <a href="InicioSesion.html" class="LinkChange">Cambiar</a>
+                </div>
+            </div>
+
+            <form class="AuthForm" id="registrationForm" novalidate>
+                <div class="FormGroup">
+                    <label for="userName" class="FormLabel">Nombre(s) *</label>
+                    <input type="text" id="userName" class="FormControl" required minlength="2">
+                    <span class="ErrorMessage" aria-live="polite"></span>
+                </div>
+
+                <div class="FormGroup">
+                    <label for="userLastName" class="FormLabel">Primer apellido *</label>
+                    <input type="text" id="userLastName" class="FormControl" required>
+                    <span class="ErrorMessage" aria-live="polite"></span>
+                </div>
+
+                <div class="FormGroup">
+                    <label for="userSecondLastName" class="FormLabel">Segundo apellido (opcional)</label>
+                    <input type="text" id="userSecondLastName" class="FormControl">
+                    <span class="ErrorMessage" aria-live="polite"></span>
+                </div>
+
+                <div class="FormGroup">
+                    <label for="userPhone" class="FormLabel">Número de teléfono</label>
+                    <div class="PhoneInputWrapper">
+                        <div class="RegionSelect">
+                            <img src="https://flagcdn.com/w20/mx.png" alt="México Flag" class="FlagIcon">
+                            <span>MX +52</span>
+                            <i class="fa-solid fa-caret-down"></i>
+                        </div>
+                        <input type="tel" id="userPhone" class="FormControl PhoneControl">
+                    </div>
+                    <span class="ErrorMessage" aria-live="polite"></span>
+                </div>
+
+                <div class="FormGroup">
+                    <label for="userPassword" class="FormLabel">Contraseña *</label>
+                    <div class="PasswordWrapper">
+                        <input type="password" id="userPassword" class="FormControl" required>
+                        <button type="button" class="BtnTogglePassword">Mostrar</button>
+                    </div>
+                    <span class="ErrorMessage" aria-live="polite"></span>
+                </div>
+
+                <p class="LegalNotice text-justify">
+                    Al crear una cuenta, reconoces haber leído y aceptado nuestros <a href="#">Términos y condiciones</a> y <a href="#">Aviso de privacidad</a>. Se pueden aplicar tarifas de mensajes y datos. Ver nuestros <a href="#">Términos de alerta móvil</a>.
+                </p>
+
+                <button type="submit" class="BtnPrimary">Continuar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="AuthFooter">
+        <div class="FooterLeft">
+            © 2026 Walmart México y Centroamérica. Todos los derechos reservados.
+        </div>
+        <div class="FooterRight">
+            <a href="#">Términos y Condiciones</a>
+            <a href="#">Aviso de Privacidad</a>
+        </div>
+    </footer>
+    <script src="scriptInicioSesion.js"></script>
+    <script src="scriptModoObscuro.js"></script>
+</body>
+</html>

@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="stylePantalla.css">
+    <link rel="stylesheet" href="styleHeader.css">
+    <link rel="stylesheet" href="styleFooter.css">
+    <title>Walmart | Tienda en Línea</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+</head>
+    <body>
+        <a href="#contenido-principal" class="skip-link">Saltar al contenido principal</a>
+
+        <div id="onboarding-overlay" class="onboarding-overlay" role="dialog" aria-modal="true" aria-labelledby="onboarding-title">
+            <div class="onboarding-card">
+                <div class="onboarding-slide active" data-step="1">
+                    <div class="onboarding-icon" aria-hidden="true">🏠</div>
+                    <h2 id="onboarding-title">¡Bienvenido a Walmart en linea!</h2>
+                    <p>Esta es la pagina principal, aqui puedes encontrar las diferentes categorias de productos y hacer tu supermercado en línea.</p>
+                </div>
+
+                <div class="onboarding-slide" data-step="2">
+                    <div class="onboarding-icon" aria-hidden="true">🌗</div>
+                    <h2>Modo Claro u Oscuro</h2>
+                    <p>¿Prefieres comprar de noche? Cambia el modo de pantalla en cualquier momento desde la barra de navegación secundaria.</p>
+                </div>
+
+                <div class="onboarding-slide" data-step="3">
+                    <div class="onboarding-icon" aria-hidden="true">💳</div>
+                    <h2>Pago Rápido y Seguro</h2>
+                    <p>Completa tu dirección, selecciona el método de entrega y paga a meses sin intereses de forma totalmente segura.</p>
+                </div>
+
+                <div class="onboarding-footer">
+                    <button id="onboarding-skip" class="btn-skip">Omitir tutorial</button>
+                    <div class="onboarding-dots" role="img" aria-label="Progreso del tutorial: paso 1 de 3">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                    <button id="onboarding-next" class="btn-next">Siguiente paso</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="ParentHeader" id="WalmartHeader" role="banner">
+                <div class="Header">
+                    <button class="MenuMobileBtn" aria-label="Abrir menú">
+                        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+                    </button>
+
+                    <button class="Spark-Home" id="btnHome" aria-label="Ir a página de inicio de Walmart">
+                        <a class="active" href="#">
+                            <img src="Assets/WMT-Spark-SparkYellow-RGB.png" alt="Logotipo de Walmart" class="Logo">
+                        </a> 
+                    </button>
+                
+                    <button class="FavoritesBtn" aria-label="Ver mis productos guardados para reordenar">
+                        <span class="LineaSuperior">Vuelve a pedirlos</span>
+                        <span class="LineaInferior">Tus Productos</span>
+                    </button> 
+
+                    <button class="CuentaBtn" id="btnCuenta" aria-label="Iniciar sesión o gestionar mi cuenta">
+                        <i class="fa-regular fa-user IconoMobile" aria-hidden="true"></i>
+                        <span class="LineaSuperior TextoDesktop">Iniciar Sesión</span>
+                        <span class="LineaInferior TextoDesktop">Tu Cuenta</span>
+                    </button> 
+
+                    <button class="CarritoBtn" id="btnCarrito" aria-label="Carrito de compras, 0 artículos, total 0 pesos">
+                        <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+                        <span class="CarritoPrecio">$0.00</span>
+                    </button> 
+
+                    <div class="SearchBar">
+                        <div class="SearchWrapper">
+                            <input type="text" id="search-input" placeholder="Buscar en Walmart en línea o en tienda" aria-label="Buscar productos">
+                            <button class="SearchIconBtn" aria-label="Buscar">
+                                <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="SubHeader" role="navigation" aria-label="Navegación de categorías">
+                <button class="DepartamentosBtn" aria-label="Ver departamentos">
+                    Departamentos
+                </button>
+                <button class="OfertasBtn" aria-label="Ver ofertas">
+                    Ofertas
+                </button>
+                <nav class="nav-links-sub" aria-label="Navegación secundaria">
+                    <span class="separator" aria-hidden="true">|</span>
+                    <a href="#" class="sub-link">Promociones</a>
+                    <a href="#" class="sub-link">Súper</a>
+                    <a href="#" class="sub-link">Nuestras marcas</a>
+                    <a href="#" class="sub-link">Walmart Pass</a>
+                </nav>
+                <button id="theme-toggle" class="theme-btn" aria-label="Cambiar modo de pantalla oscuro o claro">🌗 Modo</button>
+            </div>
+        </div>
+
+        <main class="container" id="contenido-principal" tabindex="-1">
+
+            <section class="categories-section" aria-label="Categorías destacadas">
+                <h2>Categorías</h2>
+                <div class="categories-grid">
+                    <a href="#" class="category-card" aria-label="Ver productos de la categoría Ahorros">
+                        <div class="img-placeholder">
+                            <img src="Assets/img1.png" alt="Icono representativo de Ahorros" class="cat-img">
+                        </div>
+                        <p>Ahorros</p>
+                    </a>
+                    <a href="#" class="category-card" aria-label="Ver productos de la categoría Frutas y Verduras">
+                        <div class="img-placeholder">
+                            <img src="Assets/img2.png" alt="Frutas y verduras frescas" class="cat-img">
+                        </div>
+                        <p>Frutas y Verduras</p>
+                    </a>
+                    <a href="#" class="category-card" aria-label="Ver productos de la categoría Línea Blanca">
+                        <div class="img-placeholder">
+                            <img src="Assets/img3.png" alt="Artículos de Línea Blanca" class="cat-img">
+                        </div>
+                        <p>Línea Blanca</p>
+                    </a>
+                    <a href="#" class="category-card" aria-label="Ver productos de la categoría Deportes">
+                        <div class="img-placeholder">
+                            <img src="Assets/img4.png" alt="Artículos Deportivos" class="cat-img">
+                        </div>
+                        <p>Deportes</p>
+                    </a>
+                    <a href="#" class="category-card" aria-label="Ver productos de la categoría Despensa">
+                        <div class="img-placeholder">
+                            <img src="Assets/img5.png" alt="Productos de despensa" class="cat-img">
+                        </div>
+                        <p>Despensa</p>
+                    </a>
+                    <a href="#" class="category-card" aria-label="Ver productos de la categoría Lácteos y Huevos">
+                        <div class="img-placeholder">
+                            <img src="Assets/img6.png" alt="Lácteos, leche y huevos" class="cat-img">
+                        </div>
+                        <p>Lácteos y Huevos</p>
+                    </a>
+                    <a href="#" class="category-card" aria-label="Ver productos de la categoría Pantallas">
+                        <div class="img-placeholder">
+                            <img src="Assets/img7.png" alt="Televisiones y pantallas" class="cat-img">
+                        </div>
+                        <p>Pantallas</p>
+                    </a>
+                    <a href="#" class="category-card" aria-label="Ver productos de la categoría Celulares">
+                        <div class="img-placeholder">
+                            <img src="Assets/img8.png" alt="Teléfonos celulares inteligentes" class="cat-img">
+                        </div>
+                        <p>Celulares</p>
+                    </a>
+                    <a href="#" class="category-card" aria-label="Ver productos de la categoría Vinos y Licores">
+                        <div class="img-placeholder">
+                            <img src="Assets/img9.png" alt="Botellas de Vinos y Licores" class="cat-img">
+                        </div>
+                        <p>Vinos y Licores</p>
+                    </a>
+                    <a href="#" class="category-card" aria-label="Ver productos de la categoría Cómputo">
+                        <div class="img-placeholder">
+                            <img src="Assets/img10.png" alt="Laptops y equipo de cómputo" class="cat-img">
+                        </div>
+                        <p>Cómputo</p>
+                    </a>
+                    <a href="#" class="category-card" aria-label="Ver productos de la categoría Envío Express">
+                        <div class="img-placeholder">
+                            <img src="Assets/img11.png" alt="Servicio de entrega rápida" class="cat-img">
+                        </div>
+                        <p>Envío Express</p>
+                    </a>
+                    <a href="#" class="category-card" aria-label="Ver productos de la categoría Frescura">
+                        <div class="img-placeholder">
+                            <img src="Assets/img12.png" alt="Productos frescos del día" class="cat-img">
+                        </div>
+                        <p>Frescura</p>
+                    </a>
+                </div>
+            </section>
+
+            <section class="promo-mosaic" aria-label="Promociones y ofertas principales">
+                <div class="banner grid-row-top">
+                    <img src="Assets/BAN4.png" alt="Promoción: Ahorros especiales y suscripción de Spotify Premium" class="banner-img-row">
+                </div>
+
+                <div class="banner grid-center-left-1">
+                    <img src="Assets/BAN5.png" alt="Promoción de ropa: Descubre tu outfit ideal con Adidas" class="banner-img-side">
+                </div>
+
+                <div class="banner grid-center-main">
+                    <img src="Assets/BAN2.png" alt="Promoción deportiva: Camisetas oficiales de fútbol y bebidas Powerade" class="banner-img-center">
+                </div>
+
+                <div class="banner grid-center-right-1">
+                    <img src="Assets/BAN3.png" alt="Promoción: Disfruta el partido de fútbol acompañado con Coca-Cola" class="banner-img-side">
+                </div>
+
+                <div class="banner grid-center-left-2">
+                    <img src="Assets/BAN6.png" alt="Promoción de tenis: Haz Match Point con Perrier" class="banner-img-side">
+                </div>
+
+                <div class="banner grid-center-right-2">
+                    <img src="Assets/BAN7.png" alt="Ofertas en alimentos: Salchichonería fina con hasta un 30% de descuento" class="banner-img-side-fill">
+                </div>
+
+                <div class="banner grid-row-bottom">
+                    <img src="Assets/BAN1.png" alt="Beneficios exclusivos: Envíos ilimitados sin costo adicional contratando Walmart Pass" class="banner-img-row">
+                </div>
+            </section>
+
+            <section class="discover-section" aria-label="Descubre más opciones">
+                <h2>Descubre Más</h2>
+                <div class="discover-grid">
+                    <a href="#" class="discover-card" aria-label="Explorar sección de Juguetes">
+                        <div class="discover-img-box">
+                            <img src="Assets/D1.png" alt="Sección Juguetes infantiles" class="discover-img">
+                        </div>
+                        <span class="discover-text">Juguetes</span>
+                    </a>
+                    <a href="#" class="discover-card" aria-label="Explorar sección de Alimentos y Accesorios para Mascotas">
+                        <div class="discover-img-box">
+                            <img src="Assets/D2.webp" alt="Sección Productos de Mascotas" class="discover-img">
+                        </div>
+                        <span class="discover-text">Mascotas</span>
+                    </a>
+                    <a href="#" class="discover-card" aria-label="Explorar sección de Cuidado de Bebés">
+                        <div class="discover-img-box">
+                            <img src="Assets/D3.webp" alt="Sección Artículos para Bebés" class="discover-img">
+                        </div>
+                        <span class="discover-text">Bebés</span>
+                    </a>
+                    <a href="#" class="discover-card" aria-label="Explorar ropa y calzado de Deportes">
+                        <div class="discover-img-box">
+                            <img src="Assets/D4.png" alt="Sección Deportes" class="discover-img">
+                        </div>
+                        <span class="discover-text">Deportes</span>
+                    </a>
+                    <a href="#" class="discover-card" aria-label="Explorar consolas y Videojuegos">
+                        <div class="discover-img-box">
+                            <img src="Assets/D5.webp" alt="Sección Consolas y Videojuegos" class="discover-img">
+                        </div>
+                        <span class="discover-text">Videojuegos</span>
+                    </a>
+                    <a href="#" class="discover-card" aria-label="Explorar departamento de Accesorios Automotriz">
+                        <div class="discover-img-box">
+                            <img src="Assets/D6.webp" alt="Sección Automotriz" class="discover-img">
+                        </div>
+                        <span class="discover-text">Automotriz</span>
+                    </a>
+                    <a href="#" class="discover-card" aria-label="Explorar sección de Libros y Cultura">
+                        <div class="discover-img-box">
+                            <img src="Assets/D7.webp" alt="Sección Libros y Revistas" class="discover-img">
+                        </div>
+                        <span class="discover-text">Cultura</span>
+                    </a>
+                    <a href="#" class="discover-card" aria-label="Explorar sección de Higiene y Cuidado Personal">
+                        <div class="discover-img-box">
+                            <img src="Assets/D8.webp" alt="Sección Cremas y Cuidado Personal" class="discover-img">
+                        </div>
+                        <span class="discover-text">Cuidado Personal</span>
+                    </a>
+                </div>
+            </section>
+
+            <section class="products-section" aria-label="Productos destacados">
+                <div class="products-slider">
+
+                    <article class="product-card">
+                        <button class="btn-add" aria-label="Agregar Apple AirPods Segunda Generación al carrito">+ Agregar</button>
+            
+                        <a href="DetalleCompra.html" class="product-card-link" aria-label="Ver detalle de Apple AirPods Segunda Generación, precio 2,499 pesos">
+                            <div class="product-img-box">
+                                <img src="Assets/AIRPODS2GEN.png" alt="Estuche abierto mostrando los audífonos inalámbricos Apple AirPods Generación 2" class="product-item-img">
+                            </div>
+                            <p class="product-price">$ 2,499.00</p>
+                            <h3 class="product-brand">Apple</h3>
+                            <p class="product-desc">AirPods Segunda Generación con Estuche de Carga</p>
+                            <div class="product-rating" role="img" aria-label="Calificación: 5 de 5 estrellas">★★★★★</div>
+                        </a>
+                    </article>
+
+                    <article class="product-card">
+                        <button class="btn-add" aria-label="Agregar Álbum de Estampas del Mundial al carrito">+ Agregar</button>
+                        <a href="DetalleCompra.html" class="product-card-link" aria-label="Ver detalle de Álbum Oficial de Estampas Copa del Mundo FIFA 2026, precio 4,000 pesos">
+                            <div class="product-img-box">
+                                <img src="Assets/ALBUMDELMUNDIAL.png" alt="Caja y portada oficial del Álbum de estampas de la Copa del Mundo FIFA 2026" class="product-item-img">
+                            </div>
+                            <p class="product-price">$ 4,000.00</p>
+                            <h3 class="product-brand">Panini</h3>
+                            <p class="product-desc">Álbum Oficial de Estampas con 2 Cajas de 100 sobres de la Copa del Mundo FIFA 2026</p>
+                            <div class="product-rating" role="img" aria-label="Calificación: 5 de 5 estrellas">★★★★★</div>
+                        </a>
+                    </article>
+
+                    <article class="product-card">
+                        <button class="btn-add" aria-label="Agregar Termo Owala FreeSip al carrito">+ Agregar</button>
+                        <a href="DetalleCompra.html" class="product-card-link" aria-label="Ver detalle de Termo Owala FreeSip, precio 649 pesos">
+                            <div class="product-img-box">
+                                <img src="Assets/OWALA.png" alt="Termo Owala FreeSip fabricado en acero inoxidable de color azul insulado" class="product-item-img">
+                            </div>
+                            <p class="product-price">$ 649.00</p>
+                            <h3 class="product-brand">Owala</h3>
+                            <p class="product-desc">Termo FreeSip de Acero Inoxidable Insulado 24oz</p>
+                            <div class="product-rating" role="img" aria-label="Calificación: 5 de 5 estrellas">★★★★★</div>
+                        </a>
+                    </article>
+
+                    <article class="product-card">
+                        <button class="btn-add" aria-label="Agregar Nutella B-ready al carrito">+ Agregar</button>
+                        <a href="DetalleCompra.html" class="product-card-link" aria-label="Ver detalle de Barrita Crujiente B-ready Nutella, precio 22 pesos">
+                            <div class="product-img-box">
+                                <img src="Assets/NUTELLABREADY.png" alt="Empaque individual crujiente de barrita Nutella B-ready rellena de chocolate con avellana" class="product-item-img">
+                            </div>
+                            <p class="product-price">$ 22.00</p>
+                            <h3 class="product-brand">Nutella</h3>
+                            <p class="product-desc">Barrita Crujiente B-ready Rellena de Avellana 22g</p>
+                            <div class="product-rating" role="img" aria-label="Calificación: 5 de 5 estrellas">★★★★★</div>
+                        </a>
+                    </article>
+
+                    <article class="product-card">
+                        <button class="btn-add" aria-label="Agregar Apple iPhone 13 al carrito">+ Agregar</button>
+                        <a href="DetalleCompra.html" class="product-card-link" aria-label="Ver detalle de Apple iPhone 13, precio 11,999 pesos">
+                            <div class="product-img-box">
+                                <img src="Assets/IPHONE13.png" alt="Vista trasera y delantera del celular Apple iPhone 13 de 128 GB en Color Azul" class="product-item-img">
+                            </div>
+                            <p class="product-price">$ 11,999.00</p>
+                            <h3 class="product-brand">Apple</h3>
+                            <p class="product-desc">Apple iPhone 13 128 GB Color Azul Desbloqueado</p>
+                            <div class="product-rating" role="img" aria-label="Calificación: 5 de 5 estrellas">★★★★★</div>
+                        </a>
+                    </article>
+
+                </div>
+            </section>
+            
+            <section class="feedback-banner" role="complementary" aria-label="Sección de Comentarios">
+                <p>Queremos mejorar para ti, cuéntanos sobre tu experiencia de compra.</p>
+                <button class="btn-feedback" aria-label="Dar comentarios sobre la experiencia de compra">Dar comentarios</button>
+            </section>
+
+        </main>
+
+        <footer class="main-footer" role="contentinfo">
+            <div class="footer-columns">
+                <nav class="footer-col" aria-label="Enlaces de soporte técnico y ayuda">
+                    <a href="#">Centro de Ayuda</a>
+                    <a href="#">Aviso de Privacidad Integral</a>
+                    <a href="#">Términos y Condiciones</a>
+                    <a href="#">Publicidad Personalizada</a>
+                </nav>
+                <nav class="footer-col" aria-label="Enlaces informativos y legales">
+                    <a href="#">Propiedad Intelectual</a>
+                    <a href="#">Legales</a>
+                    <a href="#">Facturación Electrónica</a>
+                    <a href="#">Publicidad personalizada</a>
+                </nav>
+                <nav class="footer-col" aria-label="Enlaces de servicios y devoluciones">
+                    <a href="#">Devoluciones</a>
+                    <a href="#">Beneficios</a>
+                    <a href="#">Suscríbete a nuestro Newsletter</a>
+                    <a href="#">Solicitud de eliminación de cuenta</a>
+                </nav>
+                <nav class="footer-col" aria-label="Enlaces corporativos y de negocios">
+                    <a href="#">Proveedores</a>
+                    <a href="#">Walmart US</a>
+                    <a href="#">Vende con Nosotros</a>
+                    <a href="#">Buscador de Tiendas</a>
+                </nav>
+            </div>
+        </footer>
+        <script src="scriptHeader.js"></script>
+        <script src="scriptModoObscuro.js"></script>
+        <script src="scriptOnboarding.js"></script>
+    </body>
+</html>

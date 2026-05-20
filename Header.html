@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link rel="stylesheet" href="styleHeader.css">
+        <title>Walmart | Tienda en Línea</title>
+        <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+    </head>
+
+    <body>
+
+        <div class="ParentHeader" id="WalmartHeader" role="banner">
+            <div class="Header">
+                <button class="MenuMobileBtn" aria-label="Abrir menú">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <button class="Spark-Home" id="btnHome">
+                    <a class="active" href="#">
+                        <img src="Assets/WMT-Spark-SparkYellow-RGB.png" alt="Walmart Logo" class="Logo">
+                    </a> 
+                </button>
+                
+                <button class="FavoritesBtn" aria-label="Ver mis productos guardados para reordenar">
+                    <span class="LineaSuperior">Vuelve a pedirlos</span>
+                    <span class="LineaInferior">Tus Productos</span>
+                </button> 
+
+                <button class="CuentaBtn" id="btnCuenta" aria-label="Iniciar sesión o gestionar mi cuenta">
+                    <i class="fa-regular fa-user IconoMobile"></i>
+                    <span class="LineaSuperior TextoDesktop">Iniciar Sesión</span>
+                    <span class="LineaInferior TextoDesktop">Tu Cuenta</span>
+                </button> 
+
+                <button class="CarritoBtn" id="btnCarrito" aria-label="Carrito de compras, 0 artículos, total 0 pesos">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="CarritoPrecio">$0.00</span>
+                </button> 
+
+                <div class="SearchBar">
+                    <div class="SearchWrapper">
+                        <input type="text" placeholder="Buscar en Walmart en línea o en tienda">
+                        <button class="SearchIconBtn" aria-label="Buscar">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="SubHeader" role="navigation">
+                <button class="DepartamentosBtn" aria-label="Ver departamentos">
+                    Departamentos
+                </button>
+                <button class="OfertasBtn" aria-label="Ver ofertas">
+                    Ofertas
+                </button>
+                <nav class="nav-links-sub" aria-label="Navegación secundaria">
+                    <span class="separator" aria-hidden="true">|</span>
+                    <a href="#" class="sub-link" aria-label="Promociones">Promociones</a>
+                    <a href="#" class="sub-link" aria-label="Súper">Súper</a>
+                    <a href="#" class="sub-link" aria-label="Nuestras marcas">Nuestras marcas</a>
+                    <a href="#" class="sub-link" aria-label="Walmart Pass">Walmart Pass</a>
+                </nav>
+                <button id="theme-toggle" class="theme-btn" aria-label="Cambiar modo de pantalla">🌗 Modo</button>
+            </div>
+        </div>
+        <script src="scriptHeader.js"></script>
+
+    </body>
+</html>

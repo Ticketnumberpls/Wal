@@ -1,0 +1,354 @@
+/* --- Estilos Base y Variables --- */
+@import url(fonts.css);
+
+:root[data-theme="light"] {
+  --bg-color: #ffffff;      /* Un gris muy claro para el fondo global */
+  --txt: #000000;
+  --hyperlink-color: #001e60;
+  --btn-bg: #0071dc;        /* Azul Walmart */
+  --btn-text: #001e60;
+  --text-muted: #6a6a6a;
+  --btn-color: #ffffff;
+  --header-bg: #e5eefc;
+  --border-btn: #001e60;
+}
+
+:root[data-theme="dark"] {
+  --bg-color: #1e1e1e;      /* Negro profundo para el fondo global */
+  --txt: #ffffff;
+  --hyperlink-color: #ffffff;
+  --btn-bg: #0071dc;        /* Azul Walmart destaca mejor en modo oscuro */
+  --btn-text: #001e60;
+   --text-muted: #a1a1a1;
+  --btn-color: #e5eefc;
+  --header-bg: #011e60;
+  --border-btn: #0071dc;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: "Everyday Sans Web", sans-serif; /* Reemplazar por 'Everyday Sans Web' si se tiene cargado */
+    color: var(--txt-color);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    padding: 24px 16px;
+}
+
+/* Utilidad para alternar vistas en tu maquetación intermedia */
+.Hidden {
+    display: none !important;
+}
+
+/* --- Contenedor Global Interno --- */
+.AuthWrapper {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    flex-grow: 1;
+}
+
+/* Contenedor del Isotipo Walmart superior */
+.AuthLogoContainer {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 28px;
+    margin-top: 10px;
+}
+
+.AuthLogo {
+    width: 75px;
+    height: auto;
+}
+
+.AuthLogo_V2 {
+    width: 40px;
+    height: auto;
+}
+
+/* --- Tipografías y Textos --- */
+.AuthTitle {
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+    color: var(--txt-color);
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+}
+
+.AuthSubtitle {
+    font-size: 15px;
+    color: var(--text-muted);
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+/* --- Estructura de Formularios e Inputs --- */
+.AuthForm {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.FormGroup {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.FormLabel {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--txt-color);
+    margin-bottom: 6px;
+}
+
+.FormControl {
+    width: 100%;
+    height: 58px;
+    border: 1.2px solid #767676;
+    border-radius: 4px;
+    padding: 0 14px;
+    font-size: 15px;
+    color: var(--txt-color);
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.FormControl:focus {
+    border-color: #0053e2;
+    border-width: 2px;
+}
+
+/* Bloque para mostrar el correo validado arriba en el registro */
+.UserEmailDisplay {
+    margin-bottom: 24px;
+}
+
+.UserEmailDisplay .Label {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--txt-color);
+    display: block;
+    margin-bottom: 4px;
+}
+
+.EmailRow {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 15px;
+}
+
+.EmailText {
+    color: #333333;
+}
+
+.LinkChange {
+    color: var(--txt-color);
+    text-decoration: underline;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+/* --- Wrappers Especiales (Teléfono y Contraseña con botón ocultar/mostrar) --- */
+.PasswordWrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.PasswordWrapper .FormControl {
+    padding-right: 75px; /* Deja espacio para el botón "Mostrar" */
+}
+
+.BtnTogglePassword {
+    position: absolute;
+    right: 14px;
+    background: transparent;
+    border: none;
+    color: #000000;
+    font-size: 14px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/* Input compuesto de Teléfono con prefijo e icono */
+.PhoneInputWrapper {
+    display: flex;
+    border: 1px solid #767676;
+    border-radius: 4px;
+    overflow: hidden;
+    align-items: center;
+}
+
+.PhoneInputWrapper:focus-within {
+    border-color: #0053e2;
+    border-width: 2px;
+}
+
+.RegionSelect {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 12px;
+    background-color: transparent;
+    border-right: 1px solid #cccccc;
+    height: 100%;
+    font-size: 14px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.FlagIcon {
+    width: 20px;
+    height: auto;
+    border-radius: 2px;
+}
+
+.RegionSelect i {
+    font-size: 11px;
+    color: #555555;
+}
+
+.PhoneControl {
+    border: none !important; /* Quitamos el borde propio para usar el del contenedor */
+    flex-grow: 1;
+}
+
+/* --- Textos Legales y Botón Principal --- */
+.LegalNotice {
+    font-size: 12px;
+    color: #444444;
+    line-height: 1.5;
+    margin-bottom: 24px;
+    margin-top: 4px;
+}
+
+.LegalNotice a {
+    color: #000000;
+    text-decoration: underline;
+}
+
+.text-justify {
+    text-align: justify;
+}
+
+/* Botón estilizado Walmart UI */
+.BtnPrimary {
+    width: 100%;
+    height: 48px;
+    background-color: #1c51d6;
+    color: #ffffff;
+    border: none;
+    border-radius: 24px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    margin-top: 10px;
+}
+
+.BtnPrimary:hover {
+    background-color: #0036b3;
+}
+
+/* El pie de página original se mantiene invisible en móviles */
+.AuthFooter {
+    display: none;
+}
+
+
+/* ========================================== */
+/* ESTILOS ESCRITORIO (min-width: 769px)       */
+/* ========================================== */
+@media (min-width: 769px) {
+    body {
+        background-color: #ffffff;
+        justify-content: center;
+        align-items: center;
+        padding: 0;
+    }
+
+    /* Reducimos el ancho del formulario en desktop para centrarlo simétricamente */
+    .AuthWrapper {
+        max-width: 440px;
+        margin: auto;
+        padding: 40px 0;
+    }
+
+    .AuthLogoContainer {
+        margin-bottom: 32px;
+    }
+
+    .AuthLogo {
+        width: 80px;
+    }
+
+    .AuthTitle {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    /* Construcción del Pie de página horizontal inferior estilo Walmart */
+    .AuthFooter {
+        display: flex;
+        width: 100%;
+        justify-content: space-between;
+        align-items: center;
+        padding: 24px 40px;
+        border-top: 1px solid #e0e0e0;
+        font-size: 13px;
+        color: #555555;
+        background-color: #ffffff;
+    }
+
+    .FooterRight {
+        display: flex;
+        gap: 24px;
+    }
+
+    .FooterRight a {
+        color: #555555;
+        text-decoration: none;
+    }
+
+    .FooterRight a:hover {
+        text-decoration: underline;
+    }
+}
+
+/* --- Estilos de Validación en Tiempo Real --- */
+
+/* Cuando un campo regular es inválido */
+.FormControl:user-invalid {
+    border-color: #ca1212 !important; /* Rojo Walmart de advertencia */
+    background-color: #fff6f6;
+}
+
+/* Caso especial: El contenedor de teléfono cuando su input interno es inválido */
+.PhoneInputWrapper:has(.PhoneControl:user-invalid) {
+    border-color: #ca1212 !important;
+    background-color: #fff6f6;
+}
+
+/* Diseño de las etiquetas de error */
+.ErrorMessage {
+    color: #ca1212;
+    font-size: 13px;
+    font-weight: 400;
+    margin-top: 6px;
+    display: none; /* Oculto por defecto */
+}
+
+/* Mostrar el error solo si el input asociado es inválido */
+.FormControl:user-invalid ~ .ErrorMessage,
+.PhoneInputWrapper:has(.PhoneControl:user-invalid) ~ .ErrorMessage {
+    display: block;
+}

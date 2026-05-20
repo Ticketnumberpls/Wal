@@ -1,0 +1,422 @@
+/* --- Global Resets --- */
+@import url(fonts.css);
+
+:root[data-theme="light"] {
+  --bg-color: #ffffff;      /* Un gris muy claro para el fondo global */
+  --txt-color: #ffffff;
+  --hyperlink-color: #001e60;
+  --btn-bg: #0071dc;        /* Azul Walmart */
+  --btn-text: #001e60;
+  --btn-color: #ffffff;
+  --btn-theme-toggle: #0053e2;
+  --txt-theme-toggle:#ffffff;
+  --header-bg: #e5eefc;
+  --border-btn: #001e60;
+}
+
+:root[data-theme="dark"] {
+  --bg-color: #1e1e1e;      /* Negro profundo para el fondo global */
+  --txt-color: #ffffff;
+  --hyperlink-color: #ffffff;
+  --btn-bg: #0071dc;        /* Azul Walmart destaca mejor en modo oscuro */
+  --btn-text: #001e60;
+  --btn-color: #e5eefc;
+  --btn-theme-toggle: #e5eefc;
+  --txt-theme-toggle:#001e60;
+  --header-bg: #011e60;
+  --border-btn: #0071dc;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: 'Everyday Sans Web', sans-serif;
+    margin: 0;
+    padding: 0;
+    width: 100%
+}
+
+/* ========================================== */
+/* MOBILE BASE STYLES (Matches Screenshot)    */
+/* ========================================== */
+
+.ParentHeader {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    margin-bottom: 40px;
+}
+
+.Header {
+    display: flex;
+    flex-wrap: wrap; /* Splits row control between icons and search bar */
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    background: #0053e2;
+    color: #ffffff;
+}
+
+/* Hamburger button styling for mobile view */
+.Header .MenuMobileBtn {
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    font-size: 24px;
+    cursor: pointer;
+    display: block;
+    order: 1;
+}
+
+.Header .Spark-Home {
+    background: transparent;
+    border: none;
+    display: flex;
+    align-items: center;
+    order: 2;
+    margin-right: auto; /* Pushes everything following it to the far right */
+    margin-left: 15px;
+}
+
+.Header .Spark-Home .Logo {
+    width: 28px;
+    height: auto;
+}
+
+/* Hide desktop-only components on small screen targets */
+.Header .FavoritesBtn,
+.Header .SubHeader,
+.TextoDesktop {
+    display: none !important;
+}
+
+/* Account Profile Element on Mobile */
+.Header .CuentaBtn {
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    font-size: 22px;
+    cursor: pointer;
+    order: 3;
+    padding: 8px;
+}
+
+/* Cart Button adjustments for vertical stack icon/price layout */
+.Header .CarritoBtn {
+    background: transparent;
+    border: none;
+    color: #ffffff;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    order: 4;
+    padding: 4px 8px;
+}
+
+.Header .CarritoBtn i {
+    font-size: 20px;
+}
+
+.Header .CarritoPrecio {
+    font-size: 10px;
+    margin-top: 2px;
+    font-weight: 400;
+}
+
+/* Mobile Search Bar Setup (Takes 100% width on row 2) */
+.Header .SearchBar {
+    width: 100%;
+    margin-top: 12px;
+    order: 5;
+}
+
+.Header .SearchWrapper {
+    position: relative;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.Header .SearchBar input[type=text] {
+    width: 100%;
+    height: 44px;
+    padding: 0 50px 0 16px; 
+    border: none;
+    border-radius: 24px;
+    color: #000000;
+    background-color: #ffffff;
+    font-size: 14px;
+}
+
+.Header .SearchBar input[type=text]::placeholder {
+    color: #004f9a;
+    opacity: 0.8;
+}
+
+.Header .SearchIconBtn {
+    position: absolute;
+    right: 4px;
+    width: 36px;
+    height: 36px;
+    background: #001e60; /* Dark blue circular search icon container */
+    border: none;
+    border-radius: 50%;
+    color: #ffffff;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Hide the subheader container completely on Mobile views */
+.SubHeader {
+    display: none;
+}
+
+/* ========================================== */
+/* DESKTOP RESPONSIVE REBUILD (min-width: 769px) */
+/* ========================================== */
+@media (min-width: 769px) {
+    .Header {
+        height: 84px;
+        flex-wrap: nowrap;
+        padding: 0px 28px;
+    }
+
+    /* Remove Mobile Hamburger Menu icon on desktop */
+    .Header .MenuMobileBtn {
+        display: none;
+    }
+
+    .Header .Spark-Home {
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        background-color: transparent;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        order: 1;
+        margin-left: 0px;
+        margin-right: 0px;
+        transition: background 0.3s ease;
+    }
+
+    .Header .Spark-Home .Logo {
+        width: 32px;
+    }
+
+    .Header .Spark-Home:hover {
+        background-color: #001e60;
+    }
+
+    /* Reposition Search Bar into Center Column */
+    .Header .SearchBar {
+        display: flex;
+        flex-grow: 1;
+        justify-content: center;
+        width: auto;
+        max-width: 900px;
+        margin: 0px 24px;
+        order: 2;
+    }
+
+    .Header .SearchBar input[type=text] {
+        height: 50px;
+        opacity: 1;
+        font-family: "Everyday Sans Web", sans-serif;
+        font-size: 12px;
+        padding: 0 60px 0 24px;
+    }
+    
+    .Header .SearchBar input[type=text]::placeholder {
+        font-family: "Everyday Sans Web", sans-serif;
+        font-size: 12px;
+        color: #004f9a;
+        opacity: 1;
+    }
+
+    .Header .SearchIconBtn {
+        right: 8px;
+        width: 38px;
+        height: 38px;
+        font-size: 16px;
+    }
+
+    /* Restore Desktop Action Elements */
+    
+    .Header .FavoritesBtn, 
+    .Header .CuentaBtn {
+        flex-direction: column;
+        align-items: center;
+        border-radius: 30px;
+        background: transparent;
+        border: none;
+        color: #ffffff;
+        cursor: pointer;
+    }
+    
+    .Header .FavoritesBtn {
+        display: flex !important;
+        width: 160px;
+        height: 50px;
+        order: 3;
+        margin-left: auto;
+        padding: 10px 20px;
+    }
+
+    .Header .CuentaBtn {
+        display: flex;
+        width: 120px;
+        height: 50px;
+        order: 4;
+        margin-left: 10px;
+        padding: 10px 20px;
+    }
+
+    .Header .FavoritesBtn:hover, .Header .CuentaBtn:hover , .Header .CarritoBtn:hover {
+        background-color: #001e60;
+    }
+
+    /* Hide the mobile profile icon element */
+    .Header .CuentaBtn .IconoMobile {
+        display: none;
+    }
+
+    /* Bring desktop labels back online */
+    .TextoDesktop {
+        display: inline !important;
+    }
+
+    .Header .CuentaBtn .LineaSuperior, 
+    .Header .FavoritesBtn .LineaSuperior {
+        font-size: 10px;
+        font-weight: 400;
+    }
+
+    .Header .CuentaBtn .LineaInferior, 
+    .Header .FavoritesBtn .LineaInferior {
+        font-size: 14px;
+        font-weight: 700;
+    }
+
+    .Header .CarritoBtn {
+        order: 5;
+        width: 100px;
+        height: 50px;
+        border-radius: 30px;
+        margin-left: 10px;
+        flex-direction: row; /* Layout horizontal side-by-side on desktop */
+        gap: 6px;
+        padding: 10px 16px;
+    }
+
+    .Header .CarritoBtn i {
+        font-size: 22px;
+    }
+
+    .Header .CarritoPrecio {
+        font-size: 14px;
+        font-weight: 400;
+        margin-top: 0;
+    }
+
+    /* Show SubHeader navigation system */
+    .SubHeader {
+        display: flex;
+        height: 40px;
+        align-items: center;
+        padding: 0px 28px;
+        background: var(--header-bg);
+    }
+
+    .SubHeader .DepartamentosBtn, 
+    .SubHeader .OfertasBtn {
+        width: 140px;
+        height: 30px;
+        border-radius: 10px;
+        background-color: var(--btn-color);
+        border: 1px solid transparent;
+        color: #001e60;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: 700;
+        margin-right: 10px;
+    }
+
+    .SubHeader .DepartamentosBtn:hover, 
+    .SubHeader .OfertasBtn:hover {
+        border-color: var(--border-btn); 
+    }
+
+    .nav-links-sub {
+        display: flex;
+        gap: 16px;
+        align-items: center;
+    }   
+
+    .sub-link {
+    color: var(--hyperlink-color);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 400;
+    position: relative;
+    transition: color 0.2s ease;
+    }
+
+    .sub-link:hover {
+        color: #0053e2;
+    }
+
+    .sub-link::after {
+        content: '';
+        position: absolute;
+        width: 100%;
+        transform: scaleX(0);
+        height: 2px;
+        bottom: -3px;
+        left: 0;
+        background-color: #0053e2;
+        transform-origin: bottom right;
+        transition: transform 0.25s ease-out;
+    }
+
+    .sub-link:hover::after {
+        transform: scaleX(1);
+        transform-origin: bottom left;
+    }
+
+    .separator {
+        color: var(--hyperlink-color);
+        opacity: 0.3;
+    }
+
+    .theme-btn {
+        background: var(--btn-theme-toggle);
+        border: none;
+        color: var(--txt-theme-toggle);
+        padding: 6px 16px;
+        margin-left: auto;
+        border-radius: 20px;
+        cursor: pointer;
+        font-size: 13px;
+        font-weight: 700;
+        transition: background-color 0.2s ease, transform 0.1s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+
+    .theme-btn:hover {
+        background-color: #001e60;
+    }
+
+    .theme-btn:active {
+        transform: scale(0.94);
+    }
+}

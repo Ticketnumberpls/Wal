@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styleInicioSesion.css">
+    <title>Walmart | Inicia Sesión</title>
+</head>
+<body>
+
+    <main class="AuthWrapper">
+        
+        <div class="AuthLogoContainer" id="btnLogo">
+            <img src="Assets/WMT-Spark-SparkYellow-RGB.png" alt="Walmart Spark Logo" class="AuthLogo">
+        </div>
+
+        <section class="AuthStepContainer">
+            <h1 class="AuthTitle">Inicia sesión o crea una cuenta</h1>
+            <p class="AuthSubtitle">Para disfrutar de todos los beneficios</p>
+
+            <form class="AuthForm" action="InicioSesion2.html" method="GET">
+                <div class="FormGroup">
+                    <label for="identityField" class="FormLabel">Número telefónico o correo electrónico *</label>
+                    <input type="text" id="identityField" class="FormControl" placeholder="Correo electrónico o celular" required>
+                </div>
+
+                <p class="LegalNotice">
+                    Al registrarte, aceptas el <a href="#">Aviso de Privacidad</a> y los <a href="#">Términos y Condiciones</a>.
+                </p>
+
+                <button type="submit" class="BtnPrimary">Continuar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="AuthFooter">
+        <div class="FooterLeft">
+            © 2026 Walmart México y Centroamérica. Todos los derechos reservados.
+        </div>
+        <div class="FooterRight">
+            <a href="#">Términos y Condiciones</a>
+            <a href="#">Aviso de Privacidad</a>
+        </div>
+    </footer>
+    <script src="scriptInicioSesion.js"></script>
+    <script src="scriptLogo.js"></script>
+    <script src="scriptModoObscuro.js"></script>
+</body>
+</html>
